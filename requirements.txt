@@ -3,3 +3,4 @@ python-dotenv
 requests
 pytrends>=4.9.0
 pandas>=2.0.0
+huggingface_hub>=0.25.0
