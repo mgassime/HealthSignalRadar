@@ -1,3 +1,17 @@
+---
+title: HealthSignalRadar
+emoji: 🩺
+colorFrom: blue
+colorTo: green
+sdk: gradio
+sdk_version: "4.44.0"
+app_file: app.py
+pinned: false
+---
+
+# HealthSignalRadar
+AI/ML prototype for early detection of weak health risk signals from self-reported data.
+
 # Health Signal Radar (Gradio)
 
 Local-first Gradio prototype split into modular tab files.
