@@ -1,0 +1,4 @@
+{
+  "error": "Model returned invalid JSON",
+  "raw": "```json\n{\n  \"location\": \"Barcelona, Spain\",\n  \"language\": \"es\",\n  \"keywords\": {\n    \"respiratory\": [\n      \"tos seca Barcelona\",\n      \"dolor garganta fiebre\",\n      \"resfriado síntomas\",\n      \"dificultad respirar\",\n      \"gripe común\"\n    ],\n    \"gastro\": [\n      \"dolor estómago diarrea\",\n      \"náuseas vómitos\",\n      \"malestar digestivo\",\n      \"comida intoxicación\",\n      \"gastroenteritis casera\"\n    ],\n    \"cardiac\": [\n      \"dolor pecho opresión\",\n      \"palpitaciones corazón\",\n      \"falta aire repentina\",\n      \"mareos vértigo\",\n      \"presión arterial alta\"\n    ]\n  }\n}\n```"
+}

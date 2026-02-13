@@ -1,0 +1,83 @@
+{
+  "ts": "2026-02-13T08:08:23.896678Z",
+  "full_name": "Mohammed Ahmed (Sample)",
+  "age": 38,
+  "sex": "Male",
+  "country": "Yemen",
+  "city": "Sana'a",
+  "height_cm": 170,
+  "weight_kg": 90,
+  "bmi": 31.1,
+  "bp_systolic": 125,
+  "bp_diastolic": 85,
+  "resting_hr": 80,
+  "spo2": 97,
+  "blood_group": "O+",
+  "chronic_conditions": [
+    "Overweight/Obesity",
+    "Mild hypertension (borderline)",
+    "Gastritis/GERD"
+  ],
+  "past_medical_history": [
+    "No diabetes diagnosed",
+    "No asthma",
+    "No kidney disease"
+  ],
+  "family_history": [
+    "Hypertension",
+    "Type 2 diabetes"
+  ],
+  "medications": [
+    "Omeprazole 20mg (as needed)"
+  ],
+  "supplements": [
+    "Vitamin D (intermittent)"
+  ],
+  "allergies": [
+    "None known"
+  ],
+  "food_allergies": [],
+  "smoking_status": "Non-smoker",
+  "alcohol_use": "None",
+  "caffeine_intake": "Moderate",
+  "physical_activity_level": "Low to moderate",
+  "diet_pattern": "Mixed diet (often high carbohydrates, sometimes irregular meals)",
+  "sleep_hours_avg": 6,
+  "stress_level": "Moderate to high",
+  "hydration_level": "Often low during workdays",
+  "occupation": "Public Health Specialist / Field Coordinator",
+  "travel_frequency": "Frequent travel (work-related)",
+  "vaccination_status": {
+    "routine_childhood": "Completed",
+    "influenza": "Not updated this season",
+    "covid19": "2 doses + booster",
+    "hepatitis_b": "Completed",
+    "typhoid": "Unknown",
+    "yellow_fever": "Not taken",
+    "meningitis": "Unknown",
+    "tetanus_last_booster_year": 2021
+  },
+  "recent_symptoms": [
+    "Occasional heartburn",
+    "Occasional fatigue"
+  ],
+  "recent_health_risks": [
+    "Long working hours",
+    "Prolonged sitting",
+    "Irregular sleep"
+  ],
+  "mental_health_notes": "Sometimes feels burnout due to workload but no diagnosed mental health condition.",
+  "pregnancy": false,
+  "risk_flags": {
+    "cardiac_risk": "moderate",
+    "respiratory_risk": "low",
+    "metabolic_risk": "moderate",
+    "immunocompromised": false
+  },
+  "emergency_contact": {
+    "name": "Family Member (Sample)",
+    "relationship": "Brother",
+    "phone": "+967-000-000-000"
+  },
+  "notes": "This is a sample baseline profile for testing app functionality."
+}

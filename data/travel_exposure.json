@@ -1,0 +1,63 @@
+[
+  {
+    "ts": "2026-02-13T10:46:09.008271Z",
+    "type": "planned_travel",
+    "destination": "egypt",
+    "start_date": "",
+    "end_date": "",
+    "trip_type": "Business",
+    "planned_activities": [
+      "Crowded events",
+      "Rural travel"
+    ],
+    "notes": ""
+  },
+  {
+    "ts": "2026-02-13T10:47:04.180163Z",
+    "type": "recent_travel",
+    "destination": "India",
+    "return_date": "",
+    "crowd_exposure": 2,
+    "sick_contact": false,
+    "food_water_risk": true,
+    "mosquito_exposure": true,
+    "symptoms": [
+      "Cough",
+      "Sore throat",
+      "Rash",
+      "Headache"
+    ],
+    "notes": ""
+  },
+  {
+    "ts": "2026-02-13T10:51:13.160256Z",
+    "type": "planned_travel",
+    "destination": "egypt",
+    "start_date": "",
+    "end_date": "",
+    "trip_type": "Business",
+    "planned_activities": [
+      "Crowded events",
+      "Rural travel",
+      "Sea/Swimming"
+    ],
+    "notes": ""
+  },
+  {
+    "ts": "2026-02-13T10:52:18.617024Z",
+    "type": "recent_travel",
+    "destination": "india",
+    "return_date": "",
+    "crowd_exposure": 5,
+    "sick_contact": false,
+    "food_water_risk": true,
+    "mosquito_exposure": true,
+    "symptoms": [
+      "Fever",
+      "Sore throat",
+      "Fatigue",
+      "Headache"
+    ],
+    "notes": ""
+  }
+]

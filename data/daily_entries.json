@@ -1,0 +1,98 @@
+[
+  {
+    "ts": "2026-02-13T08:41:14.558169Z",
+    "energy": 6,
+    "stress": 6,
+    "sleep_quality": 7,
+    "hydration": 5,
+    "appetite": 5,
+    "symptom_severity": 1,
+    "narrative": "today is an average day i had some headache, slight back pain and i feel thirsty",
+    "exposures": [
+      "poor sleep",
+      "skipped meals",
+      "low water intake",
+      "long screen time",
+      "long work hours"
+    ]
+  },
+  {
+    "ts": "2026-02-13T08:44:12.584907Z",
+    "energy": 7,
+    "stress": 7,
+    "sleep_quality": 8,
+    "hydration": 7,
+    "appetite": 6,
+    "symptom_severity": 2,
+    "narrative": "having some fun but  i had some cough after the party and felt some pain on my calf",
+    "exposures": [
+      "poor sleep",
+      "low water intake",
+      "long screen time",
+      "long work hours",
+      "crowded place",
+      "dust/smoke exposure"
+    ],
+    "computed_scores": {
+      "Respiratory / Infection-like": 0.0,
+      "Hydration / Heat stress": 0.0,
+      "GI / Food-related": 0.0,
+      "Stress / Overload": 0.0,
+      "Lifestyle imbalance": 0.0,
+      "MSK strain": 0.0,
+      "Eye strain": 0.0,
+      "General wellbeing": 0.0
+    },
+    "computed_primary": "unknown",
+    "computed_secondary": "none",
+    "computed_confidence": "low",
+    "computed_tier": "LOW"
+  },
+  {
+    "ts": "2026-02-13T09:19:03.096535Z",
+    "computed_scores": {
+      "Respiratory / Infection-like": 0.0,
+      "Hydration / Heat stress": 0.0,
+      "GI / Food-related": 0.0,
+      "Stress / Overload": 0.0,
+      "Lifestyle imbalance": 0.0,
+      "MSK strain": 0.0,
+      "Eye strain": 0.0,
+      "General wellbeing": 0.0
+    },
+    "computed_primary": "No significant signals detected.",
+    "computed_secondary": "N/A",
+    "computed_confidence": "low",
+    "computed_tier": "LOW"
+  },
+  {
+    "ts": "2026-02-13T09:58:26.714800Z",
+    "energy": 5,
+    "stress": 5,
+    "sleep_quality": 2,
+    "hydration": 5,
+    "appetite": 4,
+    "symptom_severity": 2,
+    "exposures": [
+      "poor sleep",
+      "skipped meals",
+      "low water intake",
+      "long screen time",
+      "long work hours"
+    ],
+    "computed_scores": {
+      "Respiratory / Infection-like": 0.0,
+      "Hydration / Heat stress": 30.0,
+      "GI / Food-related": 20.0,
+      "Stress / Overload": 40.0,
+      "Lifestyle imbalance": 50.0,
+      "MSK strain": 0.0,
+      "Eye strain": 20.0,
+      "General wellbeing": 30.0
+    },
+    "computed_primary": "Lifestyle imbalance",
+    "computed_secondary": "Stress / Overload",
+    "computed_confidence": "medium",
+    "computed_tier": "MODERATE"
+  }
+]

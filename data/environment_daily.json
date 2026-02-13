@@ -1,0 +1,12 @@
+[
+  {
+    "ts": "2026-02-13T11:34:43.237137Z",
+    "location": "Barcelona, Spain",
+    "temp_c": 0,
+    "humidity_pct": 0,
+    "aqi": 0,
+    "pm25": 0,
+    "pm10": 0,
+    "notes": ""
+  }
+]
