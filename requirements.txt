@@ -1,6 +1,5 @@
-gradio>=5.0.0
+gradio==4.44.0
 python-dotenv
 requests
 pytrends>=4.9.0
-pandas>=2.0.0
-huggingface_hub>=0.25.0
+
